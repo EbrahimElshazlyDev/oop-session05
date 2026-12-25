@@ -1,0 +1,4 @@
+C:\Users\HPz\Desktop\OOPC#Assignment.5\OOPC#Assignment.5\OOPC#Assignment.5\obj\Debug\net9.0\OOPC#Assignment.5.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\HPz\Desktop\OOPC#Assignment.5\OOPC#Assignment.5\OOPC#Assignment.5\obj\Debug\net9.0\OOPC#Assignment.5.AssemblyInfoInputs.cache
+C:\Users\HPz\Desktop\OOPC#Assignment.5\OOPC#Assignment.5\OOPC#Assignment.5\obj\Debug\net9.0\OOPC#Assignment.5.AssemblyInfo.cs
+C:\Users\HPz\Desktop\OOPC#Assignment.5\OOPC#Assignment.5\OOPC#Assignment.5\obj\Debug\net9.0\OOPC#Assignment.5.csproj.CoreCompileInputs.cache
